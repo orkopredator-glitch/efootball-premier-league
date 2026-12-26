@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071a36">
+<title>Efootball Premier League | Cup 5</title>
+<style>
+:root{--bg:#06152c;--panel:#0b2346;--panel2:#102d58;--line:#234875;--gold:#ffb51b;--text:#f4f7fc;--muted:#a9bad2}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#174b82 0,#0a2344 38%,var(--bg) 78%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
+header{text-align:center;padding:34px 16px 24px;border-bottom:1px solid #25466d;background:linear-gradient(180deg,rgba(25,75,125,.55),rgba(5,20,42,.15))}
+.logo{width:90px;height:90px;margin:0 auto 12px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#163e6d,#07162d);box-shadow:0 0 28px #ffb51b35;font-size:48px}
+.kicker{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
+h1{margin:8px 0 4px;font-size:clamp(1.5rem,5vw,2.65rem);line-height:1.1;text-transform:uppercase;letter-spacing:.035em}
+.cup{display:inline-block;margin-top:8px;padding:5px 16px;border:1px solid #e9a916;border-radius:999px;color:#ffd36d;font-weight:800;letter-spacing:.16em;font-size:.85rem}
+main{width:min(1100px,100%);margin:0 auto;padding:26px 14px 48px}
+.intro{text-align:center;margin:0 0 22px}.intro h2{font-size:1.1rem;letter-spacing:.16em;margin:0 0 5px}.intro p{margin:0;color:var(--muted);font-size:.9rem}
+.group{margin:22px 0 30px;background:linear-gradient(180deg,#0d2850,#091d3a);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 14px 35px #0003}
+.group-head{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;background:linear-gradient(90deg,#153d6e,#0d2b52);border-bottom:1px solid var(--line)}
+.group-head h3{margin:0;font-size:1.1rem;letter-spacing:.08em}.group-head span{font-size:.75rem;color:#ffd36d;letter-spacing:.12em;font-weight:800}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:650px;font-variant-numeric:tabular-nums}
+th{padding:12px 9px;color:#aebfd6;font-size:.72rem;letter-spacing:.07em;text-align:center;text-transform:uppercase;background:#091d39}
+td{padding:12px 9px;text-align:center;border-top:1px solid #1d3b61;font-size:.9rem}
+tbody tr:nth-child(even){background:#ffffff08}
+td.team,th.team{text-align:left}
+td.team{font-weight:700;white-space:nowrap}
+.pos{font-weight:900;color:#ffd36d}
+.points{font-weight:900;color:#fff}
+.team-dot{display:inline-block;width:8px;height:8px;margin-right:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px #ffb51b66}
+.note{color:var(--muted);text-align:center;font-size:.78rem;margin:8px 0 0}
+footer{text-align:center;padding:20px;color:#8ea5c2;border-top:1px solid #1d3b61;font-size:.8rem}
+@media(max-width:600px){header{padding-top:25px}.logo{width:76px;height:76px;font-size:40px}main{padding:20px 10px 36px}.group{border-radius:12px}.group-head{padding:14px}.group-head h3{font-size:1rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo" aria-label="Football trophy">🏆</div>
+  <div class="kicker">The Official Tournament Table</div>
+  <h1>Efootball Premier League</h1>
+  <div class="cup">CUP 5</div>
+</header>
+<main>
+  <div class="intro"><h2>LEAGUE STANDINGS</h2><p>Group A &amp; Group B · 14 Teams</p></div>
+  <section class="group">
+    <div class="group-head"><h3>GROUP A</h3><span>7 TEAMS</span></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Pos</th><th class="team">Team</th><th title="Played">P</th><th>W</th><th>D</th><th>L</th><th>GF:GA</th><th>GD</th><th>Pts</th></tr></thead>
+      <tbody>
+        <tr><td class="pos">1</td><td class="team"><span class="team-dot"></span>ALDRIN</td><td>6</td><td>3</td><td>1</td><td>2</td><td>10:6</td><td>+4</td><td class="points">10</td></tr>
+        <tr><td class="pos">2</td><td class="team"><span class="team-dot"></span>Micky</td><td>4</td><td>3</td><td>0</td><td>1</td><td>7:3</td><td>+4</td><td class="points">9</td></tr>
+        <tr><td class="pos">3</td><td class="team"><span class="team-dot"></span>Alwin A</td><td>5</td><td>2</td><td>1</td><td>2</td><td>5:8</td><td>-3</td><td class="points">7</td></tr>
+        <tr><td class="pos">4</td><td class="team"><span class="team-dot"></span>Ashlin</td><td>2</td><td>2</td><td>0</td><td>0</td><td>3:1</td><td>+2</td><td class="points">6</td></tr>
+        <tr><td class="pos">5</td><td class="team"><span class="team-dot"></span>AMRU</td><td>5</td><td>2</td><td>0</td><td>3</td><td>5:7</td><td>-2</td><td class="points">6</td></tr>
+        <tr><td class="pos">6</td><td class="team"><span class="team-dot"></span>Prabin</td><td>4</td><td>1</td><td>1</td><td>2</td><td>3:4</td><td>-1</td><td class="points">4</td></tr>
+        <tr><td class="pos">7</td><td class="team"><span class="team-dot"></span>nahil A</td><td>4</td><td>0</td><td>1</td><td>3</td><td>1:5</td><td>-4</td><td class="points">1</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section class="group">
+    <div class="group-head"><h3>GROUP B</h3><span>7 TEAMS</span></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Pos</th><th class="team">Team</th><th title="Played">P</th><th>W</th><th>D</th><th>L</th><th>GF:GA</th><th>GD</th><th>Pts</th></tr></thead>
+      <tbody>
+        <tr><td class="pos">1</td><td class="team"><span class="team-dot"></span>Alwin j</td><td>4</td><td>3</td><td>0</td><td>1</td><td>8:4</td><td>+4</td><td class="points">9</td></tr>
+        <tr><td class="pos">2</td><td class="team"><span class="team-dot"></span>swalih</td><td>3</td><td>2</td><td>0</td><td>1</td><td>6:5</td><td>+1</td><td class="points">6</td></tr>
+        <tr><td class="pos">3</td><td class="team"><span class="team-dot"></span>Mohsin</td><td>3</td><td>2</td><td>0</td><td>1</td><td>5:5</td><td>0</td><td class="points">6</td></tr>
+        <tr><td class="pos">4</td><td class="team"><span class="team-dot"></span>shameel</td><td>3</td><td>1</td><td>0</td><td>2</td><td>6:7</td><td>-1</td><td class="points">3</td></tr>
+        <tr><td class="pos">5</td><td class="team"><span class="team-dot"></span>Abhijith</td><td>3</td><td>1</td><td>0</td><td>2</td><td>3:4</td><td>-1</td><td class="points">3</td></tr>
+        <tr><td class="pos">6</td><td class="team"><span class="team-dot"></span>shik</td><td>2</td><td>0</td><td>1</td><td>1</td><td>1:2</td><td>-1</td><td class="points">1</td></tr>
+        <tr><td class="pos">7</td><td class="team"><span class="team-dot"></span>Vishnu</td><td>2</td><td>0</td><td>1</td><td>1</td><td>2:4</td><td>-2</td><td class="points">1</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <p class="note">P = Played · W = Won · D = Drawn · L = Lost · GF = Goals For · GA = Goals Against · GD = Goal Difference · Pts = Points</p>
+</main>
+<footer>© Efootball Premier League · Cup 5</footer>
+</body>
+</html>
